@@ -1,0 +1,15 @@
+.Price {
+  background-color: #e0c367;
+  border-bottom-left-radius: inherit;
+  border-bottom-right-radius: inherit;
+  padding-top: 20px;
+  width: 100%;
+  height: 30px;
+}
+.Price .old {
+  text-decoration: line-through;
+}
+
+.Price .new {
+  font-weight: bold;
+}

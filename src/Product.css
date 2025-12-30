@@ -1,0 +1,10 @@
+.Product {
+  border: 2px solid rgb(146, 139, 139);
+  border-radius: 20px;
+  font-family: "Times New Roman", Times, serif;
+  width: 250px;
+}
+
+.Product ul {
+  list-style: none;
+}
